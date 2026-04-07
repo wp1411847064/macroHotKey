@@ -1,0 +1,145 @@
+{
+  "settings": {
+    "hotkey": "!m",
+    "menuPosition": "center",
+    "theme": "dark"
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "纯文本输入测试",
+      "description": "测试基本文本输入功能",
+      "steps": [
+        {"type": "text", "content": "Hello World! This is a simple text input test."}
+      ]
+    },
+    {
+      "id": 2,
+      "name": "特殊键测试",
+      "description": "测试Enter、Tab、Backspace等特殊按键",
+      "steps": [
+        {"type": "text", "content": "Line 1"},
+        {"type": "key", "content": "Enter"},
+        {"type": "text", "content": "Line 2"},
+        {"type": "key", "content": "Tab"},
+        {"type": "text", "content": "Indented"},
+        {"type": "key", "content": "Backspace"},
+        {"type": "text", "content": "X"}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "延迟测试",
+      "description": "测试sleep延迟功能",
+      "steps": [
+        {"type": "text", "content": "Starting..."},
+        {"type": "sleep", "ms": 1000},
+        {"type": "text", "content": "After 1 second"},
+        {"type": "sleep", "ms": 500},
+        {"type": "text", "content": "After 0.5 second"}
+      ]
+    },
+    {
+      "id": 4,
+      "name": "组合键测试",
+      "description": "测试Ctrl+C、Ctrl+V等组合键",
+      "steps": [
+        {"type": "text", "content": "Select this text"},
+        {"type": "combo", "content": "^a"},
+        {"type": "sleep", "ms": 200},
+        {"type": "combo", "content": "^c"},
+        {"type": "sleep", "ms": 200},
+        {"type": "key", "content": "End"},
+        {"type": "sleep", "ms": 100},
+        {"type": "combo", "content": "^v"}
+      ]
+    },
+    {
+      "id": 5,
+      "name": "SSH登录模拟测试",
+      "description": "模拟SSH登录完整流程",
+      "steps": [
+        {"type": "text", "content": "ssh user@192.168.1.100"},
+        {"type": "key", "content": "Enter"},
+        {"type": "sleep", "ms": 1500},
+        {"type": "text", "content": "password123"},
+        {"type": "key", "content": "Enter"},
+        {"type": "sleep", "ms": 800},
+        {"type": "text", "content": "ls -la"},
+        {"type": "key", "content": "Enter"}
+      ]
+    },
+    {
+      "id": 6,
+      "name": "中文输入测试",
+      "description": "测试中文字符输入",
+      "steps": [
+        {"type": "text", "content": "你好，世界！这是一个中文输入测试。"},
+        {"type": "key", "content": "Enter"},
+        {"type": "text", "content": "包含特殊符号：￥、%、#、@"}
+      ]
+    },
+    {
+      "id": 7,
+      "name": "混合步骤测试",
+      "description": "组合多种step类型的复杂测试",
+      "steps": [
+        {"type": "text", "content": "=== 开始测试 ==="},
+        {"type": "key", "content": "Enter"},
+        {"type": "sleep", "ms": 300},
+        {"type": "text", "content": "Step 1: 输入文本"},
+        {"type": "combo", "content": "^a"},
+        {"type": "sleep", "ms": 200},
+        {"type": "combo", "content": "^c"},
+        {"type": "key", "content": "Enter"},
+        {"type": "sleep", "ms": 500},
+        {"type": "text", "content": "Step 2: 粘贴内容 "},
+        {"type": "combo", "content": "^v"},
+        {"type": "key", "content": "Enter"},
+        {"type": "text", "content": "=== 测试结束 ==="}
+      ]
+    },
+    {
+      "id": 8,
+      "name": "快捷键全选复制粘贴测试",
+      "description": "测试Ctrl+A、Ctrl+C、Ctrl+V组合",
+      "steps": [
+        {"type": "text", "content": "Original Text Content"},
+        {"type": "sleep", "ms": 200},
+        {"type": "combo", "content": "^a"},
+        {"type": "sleep", "ms": 100},
+        {"type": "combo", "content": "^c"},
+        {"type": "sleep", "ms": 100},
+        {"type": "key", "content": "Right"},
+        {"type": "key", "content": "Space"},
+        {"type": "combo", "content": "^v"}
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Alt组合键测试",
+      "description": "测试Alt+Tab等Alt组合键",
+      "steps": [
+        {"type": "text", "content": "Testing Alt combinations:"},
+        {"type": "key", "content": "Enter"},
+        {"type": "combo", "content": "!{Tab}"},
+        {"type": "sleep", "ms": 500},
+        {"type": "text", "content": "Switched back!"}
+      ]
+    },
+    {
+      "id": 10,
+      "name": "代码片段输入测试",
+      "description": "测试多行代码输入",
+      "steps": [
+        {"type": "text", "content": "function test() {"},
+        {"type": "key", "content": "Enter"},
+        {"type": "text", "content": "  console.log('Hello');"},
+        {"type": "key", "content": "Enter"},
+        {"type": "text", "content": "  return true;"},
+        {"type": "key", "content": "Enter"},
+        {"type": "text", "content": "}"}
+      ]
+    }
+  ]
+}
